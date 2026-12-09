@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T12:30:36.799Z",
+  "checkedAt": "2026-12-09T12:38:33.661Z",
   "products": {
     "resume-studio": {
       "supplemental": [
@@ -445,56 +445,72 @@
     "harumusic": {
       "supplemental": [
         {
-          "tag": "harumusic-android-stable-0.1.16",
-          "name": "HaruMusic 0.1.16 (stable)",
+          "tag": "harumusic-android-stable-0.1.17",
+          "name": "HaruMusic 0.1.17 (stable)",
           "channel": "stable",
-          "published": "2026-12-06T11:21:00Z",
-          "url": "https://github.com/scj040921/haruapps/releases/tag/harumusic-android-stable-0.1.16",
-          "body": "# HaruMusic 0.1.16\n\n- 切歌时继续显示上一首的封面和歌词，等新曲可播放后一起切换。播放栏会显示查找音源或缓冲进度，可随时取消等待。\n- 优先接管下一首已开始的预加载，避免重复发起音频请求。将缓冲曲目移出队列会取消加载；重排后可以沿新的队列继续切歌。\n- 暂停后定位进度会保存当前位置，应用进入后台时也会保存。不同音源里同 ID 的歌曲不再共用新保存的播放进度。\n- Windows 歌词浮窗跟随真实音频时间，缓冲时不会继续高亮，跳回 0 秒可正确归零。\n- 修复 Windows 本地文件路径被音频引擎拒绝的问题，旧队列和历史记录中的本地路径可继续使用。\n- Windows 通过公开的 GitHub 正式版清单检查更新，无需 GitHub CLI 或 GitHub 登录。Android 仍读取单独签名的正式版更新清单。",
+          "published": "2026-12-09T12:35:55Z",
+          "url": "https://github.com/scj040921/haruapps/releases/tag/harumusic-android-stable-0.1.17",
+          "body": "# HaruMusic 0.1.17\n\n- 搜索结果按音源返回的顺序显示。支持搜索的 MusicFree 插件标注来源，换关键词后会取消主搜索并丢弃旧结果。搜索失败时可直接重试，安卓可点击当前关键词继续编辑。\n- 歌曲行的播放按钮会在加载期间变为取消按钮，点击可停止等待并保留此前的播放状态。\n- 播放进度拖动可以随时打断。Windows 播放栏和安卓沉浸播放页在松手时提交定位，暂停状态下也可以准确调整位置。\n- 安卓下载页整理了播放、筛选和搜索控件。下载曲目会在应用内保存可取得的歌词和封面，也可补齐旧下载的资料。\n- 播放诊断增加首帧、起播和预加载信息。遇到解码失败时会重新取源，减少重复加载同一地址。",
           "assets": [
             {
-              "name": "HaruMusic-0.1.16-android-release.apk",
-              "size": 113581228,
-              "url": "https://github.com/scj040921/haruapps/releases/download/harumusic-android-stable-0.1.16/HaruMusic-0.1.16-android-release.apk",
-              "sha256": "40052929a44d68d389e5af842ed192ee00a4261009ed90c9861436ab46232c93"
+              "name": "HaruMusic-0.1.17-android-release.apk",
+              "size": 113586376,
+              "url": "https://github.com/scj040921/haruapps/releases/download/harumusic-android-stable-0.1.17/HaruMusic-0.1.17-android-release.apk",
+              "sha256": "d6f5eeb08690d485c80be8608596486a991d31141182cc167e4ae2f64c7211f7"
             }
           ]
         },
         {
-          "tag": "harumusic-android-nightly-0.1.16-nightly.30",
-          "name": "HaruMusic 0.1.16-nightly.30 (nightly)",
+          "tag": "harumusic-android-nightly-0.1.17-nightly.33",
+          "name": "HaruMusic 0.1.17-nightly.33 (nightly)",
           "channel": "nightly",
-          "published": "2026-12-06T11:17:15Z",
-          "url": "https://github.com/scj040921/haruapps/releases/tag/harumusic-android-nightly-0.1.16-nightly.30",
-          "body": "HaruMusic nightly build 0.1.16-nightly.30",
+          "published": "2026-12-09T12:35:36Z",
+          "url": "https://github.com/scj040921/haruapps/releases/tag/harumusic-android-nightly-0.1.17-nightly.33",
+          "body": "HaruMusic nightly build 0.1.17-nightly.33",
           "assets": [
             {
-              "name": "HaruMusic-0.1.16-nightly.30-android-release.apk",
-              "size": 113581240,
-              "url": "https://github.com/scj040921/haruapps/releases/download/harumusic-android-nightly-0.1.16-nightly.30/HaruMusic-0.1.16-nightly.30-android-release.apk",
-              "sha256": "acd966738ceebad6640b1c494990b1a33ddae223d5d945ac6f885951634c9e8a"
+              "name": "HaruMusic-0.1.17-nightly.33-android-release.apk",
+              "size": 113586388,
+              "url": "https://github.com/scj040921/haruapps/releases/download/harumusic-android-nightly-0.1.17-nightly.33/HaruMusic-0.1.17-nightly.33-android-release.apk",
+              "sha256": "58395fdcaa1246ae2708efde035caa5b0fe07d9d4b69218d206ff5f62b315c5c"
             }
           ]
         }
       ],
       "stable": {
-        "tag": "v0.1.16",
-        "name": "HaruMusic 0.1.16",
+        "tag": "v0.1.17",
+        "name": "HaruMusic 0.1.17",
         "channel": "stable",
-        "published": "2026-12-06T11:15:53Z",
-        "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.16",
-        "body": "# HaruMusic 0.1.16\n\n- 切歌时继续显示上一首的封面和歌词，等新曲可播放后一起切换。播放栏会显示查找音源或缓冲进度，可随时取消等待。\n- 优先接管下一首已开始的预加载，避免重复发起音频请求。将缓冲曲目移出队列会取消加载；重排后可以沿新的队列继续切歌。\n- 暂停后定位进度会保存当前位置，应用进入后台时也会保存。不同音源里同 ID 的歌曲不再共用新保存的播放进度。\n- Windows 歌词浮窗跟随真实音频时间，缓冲时不会继续高亮，跳回 0 秒可正确归零。\n- 修复 Windows 本地文件路径被音频引擎拒绝的问题，旧队列和历史记录中的本地路径可继续使用。\n- Windows 通过公开的 GitHub 正式版清单检查更新，无需 GitHub CLI 或 GitHub 登录。Android 仍读取单独签名的正式版更新清单。",
+        "published": "2026-12-09T12:35:00Z",
+        "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.17",
+        "body": "# HaruMusic 0.1.17\n\n- 搜索结果按音源返回的顺序显示。支持搜索的 MusicFree 插件标注来源，换关键词后会取消主搜索并丢弃旧结果。搜索失败时可直接重试，安卓可点击当前关键词继续编辑。\n- 歌曲行的播放按钮会在加载期间变为取消按钮，点击可停止等待并保留此前的播放状态。\n- 播放进度拖动可以随时打断。Windows 播放栏和安卓沉浸播放页在松手时提交定位，暂停状态下也可以准确调整位置。\n- 安卓下载页整理了播放、筛选和搜索控件。下载曲目会在应用内保存可取得的歌词和封面，也可补齐旧下载的资料。\n- 播放诊断增加首帧、起播和预加载信息。遇到解码失败时会重新取源，减少重复加载同一地址。",
         "assets": [
           {
-            "name": "HaruMusic-0.1.16-win-x64.exe",
-            "size": 126292549,
-            "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.16/HaruMusic-0.1.16-win-x64.exe",
-            "sha256": "2f227f29d5754c05af224dad1856a2ecc1da30a47f209fb58935f64f1d332234"
+            "name": "HaruMusic-0.1.17-win-x64.exe",
+            "size": 126301870,
+            "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.17/HaruMusic-0.1.17-win-x64.exe",
+            "sha256": "147c176b4ec24c5e07978931b6e0fc1c393c7e165ae5cd29163870da77674cf6"
           }
         ]
       },
       "nightly": null,
       "history": [
+        {
+          "tag": "v0.1.17",
+          "name": "HaruMusic 0.1.17",
+          "channel": "stable",
+          "published": "2026-12-09T12:35:00Z",
+          "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.17",
+          "body": "# HaruMusic 0.1.17\n\n- 搜索结果按音源返回的顺序显示。支持搜索的 MusicFree 插件标注来源，换关键词后会取消主搜索并丢弃旧结果。搜索失败时可直接重试，安卓可点击当前关键词继续编辑。\n- 歌曲行的播放按钮会在加载期间变为取消按钮，点击可停止等待并保留此前的播放状态。\n- 播放进度拖动可以随时打断。Windows 播放栏和安卓沉浸播放页在松手时提交定位，暂停状态下也可以准确调整位置。\n- 安卓下载页整理了播放、筛选和搜索控件。下载曲目会在应用内保存可取得的歌词和封面，也可补齐旧下载的资料。\n- 播放诊断增加首帧、起播和预加载信息。遇到解码失败时会重新取源，减少重复加载同一地址。",
+          "assets": [
+            {
+              "name": "HaruMusic-0.1.17-win-x64.exe",
+              "size": 126301870,
+              "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.17/HaruMusic-0.1.17-win-x64.exe",
+              "sha256": "147c176b4ec24c5e07978931b6e0fc1c393c7e165ae5cd29163870da77674cf6"
+            }
+          ]
+        },
         {
           "tag": "v0.1.16",
           "name": "HaruMusic 0.1.16",
@@ -556,22 +572,6 @@
               "size": 126281553,
               "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.13/HaruMusic-0.1.13-win-x64.exe",
               "sha256": "609a8c3c12fb4d558fe586299a2a8be1c6789efaddbc1122980871f966483692"
-            }
-          ]
-        },
-        {
-          "tag": "v0.1.12",
-          "name": "HaruMusic 0.1.12",
-          "channel": "stable",
-          "published": "2026-11-12T15:55:40Z",
-          "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.12",
-          "body": "# HaruMusic 0.1.12\n\n- 移除安卓顶栏和底栏周围的整条背景遮罩。页面滚动区域延伸至屏幕边缘，顶部安全间距随正文滚动；顶栏在滚动后收起，返回顶部时恢复。\n- 提高导航、迷你播放器、按钮和播放设置的玻璃通透度，减轻白色叠层、高光和阴影，关闭安卓系统栏对比遮罩。\n- 底栏玻璃滑块支持左右触摸拖动、随速度拉伸和弹簧回弹，中途可反向打断。处理手势取消、尺寸变化和减少动态效果设置，并修复链接拖拽与安卓触摸捕获冲突。\n- 彻底移除 Salt UI 的入口、设置、播放器分支和样式，旧选择自动迁移到 Liquid Glass，保留歌词偏好、曲库和音源配置。\n\n验证：156 项单元测试、类型检查、国际化检查、生产构建和嵌入 API 流媒体测试通过；自动化验证了安卓布局、鼠标及触摸手势、歌词和下载交互，并启动实际 Electron 渲染器检查了旧配置迁移与 Liquid Glass 播放界面。手机原生系统栏和不同 WebView 的实际合成效果仍以设备验收为准。",
-          "assets": [
-            {
-              "name": "HaruMusic-0.1.12-win-x64.exe",
-              "size": 125036168,
-              "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.12/HaruMusic-0.1.12-win-x64.exe",
-              "sha256": "75f08151122a78be63ef808e08ebe3fcbbc649ac46efc0cb60796e95dfbaeada"
             }
           ]
         }

@@ -135,13 +135,10 @@ export const products = [
   {
     id: "harumusic",
     releaseHighlights: {
-      tag: "v0.1.16",
+      tag: "v0.1.17",
       items: [
-        [
-          "切歌状态更清楚",
-          "新曲准备播放前保留上一首的封面和歌词，播放栏显示缓冲状态。",
-        ],
-        ["Windows 桌面歌词", "歌词高亮跟随实际播放时间，缓冲时暂停。"],
+        ["搜索结果更好辨认", "标明支持搜索的 MusicFree 插件来源，修改关键词后会取消旧搜索。"],
+        ["播放进度更好调整", "Windows 播放栏和 Android 沉浸播放页支持松手定位，暂停时也可调整。"],
       ],
     },
     name: "HaruMusic",
