@@ -20,9 +20,14 @@
     if (!filters) return;
     const scope = filters.dataset.filterScope;
     const allowed = {
-      software: ["all", "resume-studio", "haruphoto", "harumusic"],
-      channel: ["stable", "nightly"],
+      software: ["all", "resume-studio", "haruphoto", "harumusic", "harutv"],
+      channel: ["stable", "nightly", "preview"],
       platform: ["all", "windows", "android"],
+    };
+    const channelLabel = {
+      stable: "正式版",
+      nightly: "测试版",
+      preview: "预览版",
     };
     const params = new URLSearchParams(location.search);
     const state = {
@@ -33,6 +38,19 @@
     };
     for (const key of Object.keys(allowed))
       if (allowed[key].includes(params.get(key))) state[key] = params.get(key);
+    const hasStableTV = () =>
+      Boolean(
+        document.querySelector(
+          '[data-product="harutv"][data-channel="stable"]',
+        ),
+      );
+    if (
+      (scope === "downloads" || scope === "updates") &&
+      state.software === "harutv" &&
+      !params.has("channel") &&
+      !hasStableTV()
+    )
+      state.channel = "preview";
     const input = document.querySelector("#guide-search");
     if (input) input.value = state.q;
     const summary = document.querySelector("[data-results]");
@@ -67,7 +85,7 @@
         const notice = document.querySelector(".nightly-notice");
         if (notice) notice.hidden = state.channel !== "nightly";
         if (summary)
-          summary.textContent = `找到 ${count} 个${state.channel === "nightly" ? "测试版" : "正式版"}安装包`;
+          summary.textContent = `找到 ${count} 个${channelLabel[state.channel]}安装包`;
       } else if (scope === "guides") {
         const tokens = state.q
           .toLocaleLowerCase()
@@ -95,7 +113,7 @@
           if (!card.hidden) count++;
         });
         if (summary)
-          summary.textContent = `共 ${count} 条${state.channel === "nightly" ? "测试版" : "正式版"}更新记录`;
+          summary.textContent = `共 ${count} 条${channelLabel[state.channel]}更新记录`;
       }
       if (empty) empty.hidden = count > 0;
       if (pushUrl) {
@@ -121,6 +139,11 @@
         const { filter, value } = button.dataset;
         if (!allowed[filter]?.includes(value)) return;
         state[filter] = value;
+        if (filter === "software" && scope !== "guides") {
+          if (value === "harutv" && !hasStableTV()) state.channel = "preview";
+          else if (state.channel === "preview") state.channel = "stable";
+        }
+
         update();
       },
       { signal },

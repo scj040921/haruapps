@@ -10,6 +10,13 @@ export const site = {
 export const products = [
   {
     id: "resume-studio",
+    releaseHighlights: {
+      tag: "v0.9.11",
+      items: [
+        ["笔试复盘", "按题号或标题直接跳转，返回时继续上次浏览的位置。"],
+        ["面试练习", "优化标记后切题与随机抽题，处理空题库和只有一题的情况。"],
+      ],
+    },
     name: "拾简",
     english: "Resume Studio",
     repo: "scj040921/resume-studio",
@@ -65,6 +72,13 @@ export const products = [
   },
   {
     id: "haruphoto",
+    releaseHighlights: {
+      tag: "v1.3.12",
+      items: [
+        ["按序号跳转", "在查看器按 Ctrl+G，输入照片序号直接跳转。"],
+        ["返回图库定位", "从查看器回到当前结果，在图库中找到对应照片。"],
+      ],
+    },
     name: "Haruphoto",
     english: "Photo Album",
     repo: "scj040921/haruphoto",
@@ -120,30 +134,82 @@ export const products = [
   },
   {
     id: "harumusic",
+    releaseHighlights: {
+      tag: "v0.1.16",
+      items: [
+        [
+          "切歌状态更清楚",
+          "新曲准备播放前保留上一首的封面和歌词，播放栏显示缓冲状态。",
+        ],
+        ["Windows 桌面歌词", "歌词高亮跟随实际播放时间，缓冲时暂停。"],
+      ],
+    },
     name: "HaruMusic",
     english: "Music Player",
     repo: "scj040921/HaruMusic",
+    androidRepo: "scj040921/haruapps",
+    androidMin: "7.0",
     icon: "harumusic.png",
     number: "03",
     category: "音乐 · 聆听",
     color: "sage",
     tagline: "给音乐留一点空间。",
-    description: "桌面音乐播放器，让播放、歌词与曲库陪伴日常。",
-    platforms: ["Windows"],
-    requirements: "Windows x64",
+    description: "Windows 和 Android 音乐播放器，让播放、歌词与曲库陪伴日常。",
+    platforms: ["Windows", "Android"],
+    requirements: "Windows x64 · Android 7.0 及以上",
     summary: "打开音乐，享受当下。",
-    detail: "在桌面聆听音乐，浏览曲库与歌词，按自己的习惯调整播放设置。",
+    detail:
+      "在电脑或手机上聆听音乐，浏览曲库与歌词，按自己的习惯调整播放设置。",
     features: [],
     steps: [
-      "下载 Windows 安装包",
+      "选择 Windows 安装包或 Android APK",
       "安装并打开 HaruMusic",
       "浏览音乐，调整播放设置",
     ],
     notes: [
-      "本页提供 Windows x64 安装包。",
       "音乐内容与服务的可用性取决于对应服务及其使用条款。",
       "HaruMusic 基于 AlgerMusicPlayer，源码与许可信息见项目仓库。",
     ],
     sourceDocs: ["README.md", "LICENSE"],
+  },
+  {
+    id: "harutv",
+    releaseHighlights: {
+      tag: "v0.4.1",
+      items: [
+        [
+          "桌面网页点播",
+          "从搜索结果进入应用内的网页播放器，选择可用线路和剧集。",
+        ],
+        ["保留观看进度", "在观看记录找到已播放内容，方便回到之前的位置。"],
+      ],
+    },
+    name: "haruTV",
+    english: "Windows 影视播放器",
+    repo: "scj040921/haruTV",
+    prereleaseChannel: "preview",
+    icon: "harutv.png",
+    number: "04",
+    category: "影视 · 发现",
+    color: "violet",
+    tagline: "从发现下一部，到接着看完。",
+    description:
+      "面向 Windows 的影视发现与播放应用。浏览推荐和厂牌目录、搜索片名，并从观看记录继续。",
+    platforms: ["Windows"],
+    requirements: "Windows x64",
+    summary: "在同一个窗口里找片和续看。",
+    detail:
+      "首页适合随手挑选，分类和厂牌目录适合按偏好浏览。找到作品后，可搜索可用片源，并在本机记录观看进度。",
+    steps: [
+      "下载 Windows x64 预览版",
+      "安装并打开 haruTV",
+      "浏览首页或搜索片名",
+    ],
+    notes: [
+      "当前公开发行是开发预览版，安装包未做商业代码签名。",
+      "目录与推荐用于发现影片，实际播放取决于所选片源和网络。",
+      "应用在本机保存观看进度，部分网页片源可能要求在站点内完成验证。",
+    ],
+    sourceDocs: ["HARUTV.md", "NOTICE.md"],
   },
 ];

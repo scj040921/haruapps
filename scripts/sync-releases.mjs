@@ -86,20 +86,59 @@ export function selectReleases(releases, repo) {
 }
 
 async function main() {
-  // Write only after every repository succeeds, so a failed refresh retains the complete previous snapshot.
+  async function fetchReleases(repo) {
+    const response = await fetch(
+      `https://api.github.com/repos/${repo}/releases?per_page=100`,
+      {
+        headers,
+        signal: AbortSignal.timeout(30000),
+      },
+    );
+    if (!response.ok)
+      throw new Error(`${repo}: GitHub HTTP ${response.status}`);
+    return response.json();
+  }
+
+  // Write only after every configured release source succeeds.
   const results = await Promise.all(
     products.map(async (product) => {
-      const response = await fetch(
-        `https://api.github.com/repos/${product.repo}/releases?per_page=100`,
-        { headers, signal: AbortSignal.timeout(30000) },
+      const selected = selectReleases(
+        await fetchReleases(product.repo),
+        product.repo,
       );
-      if (!response.ok)
-        throw new Error(`${product.repo}: GitHub HTTP ${response.status}`);
-      const selected = selectReleases(await response.json(), product.repo);
-      if (!selected.stable)
-        throw new Error(`${product.repo}: no downloadable Stable release`);
+      if (product.prereleaseChannel === "preview" && selected.nightly) {
+        selected.preview = { ...selected.nightly, channel: "preview" };
+        selected.nightly = null;
+      }
+      if (!selected.stable && !selected.preview)
+        throw new Error(`${product.repo}: no downloadable release`);
+      if (product.androidRepo) {
+        const releases = (await fetchReleases(product.androidRepo)).filter(
+          (r) =>
+            r.tag_name.startsWith(`${product.id}-android-`) &&
+            r.assets.some((asset) =>
+              /^HaruMusic-.*-android-release\.apk$/i.test(asset.name),
+            ),
+        );
+        const android = selectReleases(releases, product.androidRepo);
+        if (!android.stable)
+          throw new Error(
+            `${product.id}: no downloadable Android Stable release`,
+          );
+        selected.supplemental.push(
+          ...[android.stable, android.nightly].filter(Boolean),
+        );
+      }
       console.log(
-        `${product.id}: Stable ${selected.stable.tag}; Nightly ${selected.nightly?.tag || "none"}`,
+        `${product.id}: ${[
+          selected.stable,
+          selected.nightly,
+          selected.preview,
+          ...selected.supplemental,
+        ]
+          .filter(Boolean)
+          .map((r) => `${r.channel} ${r.tag}`)
+          .join("; ")}`,
       );
       return [product.id, selected];
     }),

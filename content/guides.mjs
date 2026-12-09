@@ -384,7 +384,7 @@ export const guides = [
       {
         title: "认清不同文件",
         paragraphs: [
-          "Setup.exe 是 Windows 安装器；portable.zip 或 windows-x64.zip 是便携包；APK 用于 Android。两款软件目前都没有 macOS 或 iOS 安装包，Haruphoto 也没有 Android 版。",
+          "Setup.exe 是 Windows 安装器；portable.zip 或 windows-x64.zip 是便携包；APK 用于 Android。各软件提供的平台以下载中心标注为准。",
           "下载按钮直接指向项目 GitHub Releases，不会要求注册网站账号。访问速度取决于当地网络；下载失败可从对应版本的发行页面重试。",
         ],
       },
@@ -403,7 +403,7 @@ export const guides = [
     product: "harumusic",
     category: "开始使用",
     title: "安装并开始使用 HaruMusic",
-    description: "下载 Windows 版，开始浏览和播放音乐。",
+    description: "安装 Windows 或 Android 版，开始浏览和播放音乐。",
     minutes: 3,
     sections: [
       {
@@ -417,6 +417,42 @@ export const guides = [
           "启动 HaruMusic，浏览音乐并调整播放设置。",
         ],
         tip: "请核对发行页面和文件摘要。",
+      },
+      {
+        title: "安装 Android 版",
+        paragraphs: [
+          "在下载中心筛选 HaruMusic、Android 和正式版，下载 APK。打开文件并按 Android 提示完成安装。",
+        ],
+        steps: [
+          "在手机上打开 HaruMusic。",
+          "浏览音乐或搜索曲目，再打开播放视图查看歌词。",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "harutv-install",
+    product: "harutv",
+    category: "开始使用",
+    title: "安装 haruTV 并开始浏览",
+    description: "下载 Windows 预览版，浏览推荐、搜索影片和查看观看记录。",
+    minutes: 3,
+    sections: [
+      {
+        title: "安装 Windows 预览版",
+        steps: [
+          "在下载中心选择 haruTV 和预览版。",
+          "核对安装包文件名和 SHA-256，打开安装包并按提示完成安装。",
+        ],
+        paragraphs: ["当前预览版提供 Windows x64 安装包。"],
+      },
+      {
+        title: "找到想看的内容",
+        steps: [
+          "从首页推荐或分类浏览开始，也可在顶部搜索片名。",
+          "打开作品并选择可用片源。若站点要求验证，请按页面提示完成。",
+          "下次从观看记录中继续。",
+        ],
       },
     ],
   },

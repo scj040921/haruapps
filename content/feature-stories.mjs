@@ -287,4 +287,42 @@ export const featureStories = {
       caption: "设置页面示意 · 非应用截图",
     },
   ],
+  harutv: [
+    {
+      id: "discover",
+      label: "片单与搜索",
+      icon: "search",
+      image: "harutv-home.webp",
+      kicker: "影片发现",
+      title: "从推荐开始，也能直接搜片名。",
+      description:
+        "首页按内容类型和题材组织推荐。已有目标时，用搜索框查找影片。",
+      points: [
+        [
+          "按题材浏览",
+          "从电影、剧集、动漫等分类开始，再按题材、地区或年代缩小范围。",
+        ],
+        ["从上次的位置继续", "打开观看记录，找到之前看的内容并续播。"],
+      ],
+      guide: "harutv-install",
+      guideLabel: "查看安装与使用说明",
+      caption: "haruTV 项目截图 · 首页与推荐",
+    },
+    {
+      id: "brands",
+      label: "厂牌目录",
+      icon: "grid",
+      image: "harutv-brands.webp",
+      kicker: "厂牌浏览",
+      title: "顺着喜欢的厂牌找下一部。",
+      description: "从厂牌专区进入作品目录，适合按制作或发行厂牌探索。",
+      points: [
+        ["在目录内搜索", "输入作品名，或按类型、题材和年份筛选。"],
+        ["从目录转到搜索", "打开感兴趣的作品，再查看有哪些可用的播放来源。"],
+      ],
+      guide: "harutv-install",
+      guideLabel: "查看安装与使用说明",
+      caption: "haruTV 项目截图 · 厂牌目录",
+    },
+  ],
 };

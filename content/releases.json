@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-12T16:22:05.921Z",
+  "checkedAt": "2026-12-09T12:30:36.799Z",
   "products": {
     "resume-studio": {
       "supplemental": [
@@ -20,18 +20,18 @@
           ]
         },
         {
-          "tag": "android-nightly-20261108-70d53652",
-          "name": "拾简 Android 0.9.14-nightly.20261108.70d53652",
+          "tag": "android-nightly-20261113-eea8e2a7",
+          "name": "拾简 Android 0.9.14-nightly.20261113.eea8e2a7",
           "channel": "nightly",
-          "published": "2026-11-08T05:22:52Z",
-          "url": "https://github.com/scj040921/resume-studio/releases/tag/android-nightly-20261108-70d53652",
-          "body": "Android 0.9.14-nightly.20261108.70d53652\n\n\n\n仅更新安卓端，桌面更新通道保持独立。\n\n# Android v0.9.14\r\n\r\n- 调整玻璃弹窗和底部导航的材质，完善面板退场与键盘操作的反馈，并支持减少动态效果。\r\n- 首页“最近的简历”堆叠可展开最近三份简历，并在列表内直接新建简历；只有一份简历时也能使用该入口。\r\n- 收藏职位可按最近更新、公司、职位名称或截止时间排序；没有截止日期的职位排在最后。\r\n- 修复最近简历只有列表淡入的问题：补齐叠卡展开、收起及连续反向点击过渡。\r\n- 统一关闭按钮、链接与展开入口的蓝色触摸高亮，保留按压反馈和键盘焦点提示。\r\n\r\n- 统一页面排版、内容面板、按钮和表单状态，导航保留玻璃材质。\r\n- 简历、收藏、投递、日程、面试题库和笔试复盘提供对应的空状态与直接添加入口。\r\n- 搜索无结果时支持一键清空筛选，窄屏工具栏与操作按钮按宽度排列。\r\n- 页面使用短距离淡入过渡，保留卡片展开、按钮反馈及系统减少动态效果设置。\r\n- 弹窗支持焦点约束、Tab 循环、Esc 取消与关闭后焦点恢复，补全表单标签关联。",
+          "published": "2026-11-13T11:25:30Z",
+          "url": "https://github.com/scj040921/resume-studio/releases/tag/android-nightly-20261113-eea8e2a7",
+          "body": "Android 0.9.14-nightly.20261113.eea8e2a7\n\n\n\n仅更新安卓端，桌面更新通道保持独立。\n\n# Android v0.9.14\r\n\r\n- 系统返回键统一取消弹窗，修复连续返回手势互相干扰，并补齐关闭动态效果时的返回预览处理。\r\n- 调整玻璃弹窗和底部导航的材质，完善面板退场与键盘操作的反馈，并支持减少动态效果。\r\n- 首页“最近的简历”堆叠可展开最近三份简历，并在列表内直接新建简历；只有一份简历时也能使用该入口。\r\n- 收藏职位可按最近更新、公司、职位名称或截止时间排序；没有截止日期的职位排在最后。\r\n- 修复最近简历只有列表淡入的问题：补齐叠卡展开、收起及连续反向点击过渡。\r\n- 统一关闭按钮、链接与展开入口的蓝色触摸高亮，保留按压反馈和键盘焦点提示。\r\n\r\n- 统一页面排版、内容面板、按钮和表单状态，导航保留玻璃材质。\r\n- 简历、收藏、投递、日程、面试题库和笔试复盘提供对应的空状态与直接添加入口。\r\n- 搜索无结果时支持一键清空筛选，窄屏工具栏与操作按钮按宽度排列。\r\n- 页面使用短距离淡入过渡，保留卡片展开、按钮反馈及系统减少动态效果设置。\r\n- 弹窗支持焦点约束、Tab 循环、Esc 取消与关闭后焦点恢复，补全表单标签关联。",
           "assets": [
             {
-              "name": "ResumeStudio-Android-v0.9.14-nightly.20261108.70d53652.apk",
+              "name": "ResumeStudio-Android-v0.9.14-nightly.20261113.eea8e2a7.apk",
               "size": 31762869,
-              "url": "https://github.com/scj040921/resume-studio/releases/download/android-nightly-20261108-70d53652/ResumeStudio-Android-v0.9.14-nightly.20261108.70d53652.apk",
-              "sha256": "6ccfd57da1c99f4dd36eec326316a8a4599499c7c5036b813a0813f77553427a"
+              "url": "https://github.com/scj040921/resume-studio/releases/download/android-nightly-20261113-eea8e2a7/ResumeStudio-Android-v0.9.14-nightly.20261113.eea8e2a7.apk",
+              "sha256": "b36cd38bd1fd5951403dc0c9b97deb5851e9d2654fb931c9e56b44d7ac9b5cfa"
             }
           ]
         }
@@ -65,30 +65,30 @@
         ]
       },
       "nightly": {
-        "tag": "nightly-20261108-70d53652",
-        "name": "拾简 Nightly nightly-20261108-70d53652",
+        "tag": "nightly-20261113-eea8e2a7",
+        "name": "拾简 Nightly nightly-20261113-eea8e2a7",
         "channel": "nightly",
-        "published": "2026-11-08T05:27:39Z",
-        "url": "https://github.com/scj040921/resume-studio/releases/tag/nightly-20261108-70d53652",
-        "body": "Nightly 每日测试版，可能包含尚未稳定的改动。\n\n源码提交：70d53652be07ddeebc24a20722d8a2d2da8eef21",
+        "published": "2026-11-13T11:30:10Z",
+        "url": "https://github.com/scj040921/resume-studio/releases/tag/nightly-20261113-eea8e2a7",
+        "body": "桌面首页排版更新（Nightly 测试版）。\n\n- 宽屏时简历标题与两个主要操作并排，减少首屏空位。\n- 快捷入口统一为四列，窄窗口按两列换行。\n- 工作进度独立成栏，四项数字等宽排列，窄窗口自动换行。\n- 主操作、进度、近期安排及跟进区域统一边界和间距。\n- 最近修改的简历使用自适应卡片网格。\n\n本地已通过 22 项原生交互检查与 82 项工作台回归。GitHub Windows CI、Nightly 完整验证及安装包检查通过。\n\n源码提交：eea8e2a7c746641e8e21787de798cd9f83987071",
         "assets": [
           {
-            "name": "ResumeStudio-v0.9.12-nightly.20261108.70d53652-Setup-x64.exe",
-            "size": 54773856,
-            "url": "https://github.com/scj040921/resume-studio/releases/download/nightly-20261108-70d53652/ResumeStudio-v0.9.12-nightly.20261108.70d53652-Setup-x64.exe",
-            "sha256": "0ac5355b4ff1632d1ccdcb474fecea5881713cb716ba62c2074d7ba384d4a63e"
+            "name": "ResumeStudio-v0.9.12-nightly.20261113.eea8e2a7-Setup-x64.exe",
+            "size": 54775604,
+            "url": "https://github.com/scj040921/resume-studio/releases/download/nightly-20261113-eea8e2a7/ResumeStudio-v0.9.12-nightly.20261113.eea8e2a7-Setup-x64.exe",
+            "sha256": "369e1f815b45590d935c3acfc8a851a9101266194cd1c899339b8db95592709d"
           },
           {
-            "name": "ResumeStudio-v0.9.12-nightly.20261108.70d53652-windows-x64.zip",
-            "size": 70338967,
-            "url": "https://github.com/scj040921/resume-studio/releases/download/nightly-20261108-70d53652/ResumeStudio-v0.9.12-nightly.20261108.70d53652-windows-x64.zip",
-            "sha256": "251a0b7891d48505be69c62833106914d49e895de35376f600ed05202597c502"
+            "name": "ResumeStudio-v0.9.12-nightly.20261113.eea8e2a7-windows-x64.zip",
+            "size": 70339799,
+            "url": "https://github.com/scj040921/resume-studio/releases/download/nightly-20261113-eea8e2a7/ResumeStudio-v0.9.12-nightly.20261113.eea8e2a7-windows-x64.zip",
+            "sha256": "af77a1933ce411512338ab71d3b2c44738f46893bee679524b17af416e471d61"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 624,
-            "url": "https://github.com/scj040921/resume-studio/releases/download/nightly-20261108-70d53652/SHA256SUMS.txt",
-            "sha256": "d246bcf96a7a83eaf8acde6f8355ccc56474ed0a97e5510090d85987fcc119a1"
+            "url": "https://github.com/scj040921/resume-studio/releases/download/nightly-20261113-eea8e2a7/SHA256SUMS.txt",
+            "sha256": "ef4de3eb71a417f1367599b1f1253f00bb8eae83250ec794170557828c037d06"
           }
         ]
       },
@@ -244,62 +244,118 @@
     "haruphoto": {
       "supplemental": [],
       "stable": {
-        "tag": "v1.3.10",
-        "name": "haruphoto 1.3.10 Stable · v1.3.10",
+        "tag": "v1.3.12",
+        "name": "haruphoto 1.3.12 Stable · v1.3.12",
         "channel": "stable",
-        "published": "2026-10-21T09:14:26Z",
-        "url": "https://github.com/scj040921/haruphoto/releases/tag/v1.3.10",
-        "body": "Source commit: 16e889c161ec263105e784336c5b449d629779ee\n\nStable 稳定发行版。\n\n安装请下载 Setup.exe；便携版请完整解压 portable.zip。无需 CMD 或额外安装 .NET。安装器未商业签名，Windows 可能提示未知发布者。\n\n# v1.3.10 · 更清晰的图库与地图体验\r\n\r\n- 重排图库搜索、筛选、分页和筛选摘要，避免窗口宽度变化时控件相互覆盖。\r\n- 更新地图相册的操作栏、地点搜索、照片放置预览和地点照片卡片，布局更清楚且视觉更统一。\r\n- 优化大图库收藏数量统计，改用增量计数，避免每次操作都重新扫描整本图库。\r\n- 修复更新程序遇到安装目录被其他进程占用时的替换回退，并增强失败回滚保护。\r\n- 保持地图位置和批注仅存于本地；照片文件本身不会因这些改动而被修改。\r\n\r\n安装版下载 `haruphoto-v1.3.10-Setup.exe`；便携版请完整解压 `haruphoto-v1.3.10-portable.zip`。程序自带运行时，无需另装 .NET 或使用 CMD。",
+        "published": "2026-12-06T11:49:30Z",
+        "url": "https://github.com/scj040921/haruphoto/releases/tag/v1.3.12",
+        "body": "Source commit: c2ee6226a23ea0bcca9b3b524f71e8cd97d80a99\n\nStable 稳定发行版。\n\n安装请下载 Setup.exe；便携版请完整解压 portable.zip。无需 CMD 或额外安装 .NET。安装器未商业签名，Windows 可能提示未知发布者。\n\n# v1.3.12 · 快速选片与定位\r\n\r\n- 点击查看器中的照片序号，或按 Ctrl+G，即可输入序号跳转。序号按当前筛选结果或当前地图地点计算，胶片条会跟随选择。\r\n- 查看器工具栏新增收藏按钮。收藏状态与详情栏和 F 快捷键同步。\r\n- 在查看器选择「更多 → 在图库中定位」，可返回当前结果、跳到对应页并短暂描边。瀑布流会提前准备目标附近的卡片。\r\n- 输入序号时暂缓幻灯片播放。输入超出范围时提示有效范围，并保留当前照片。",
         "assets": [
           {
-            "name": "haruphoto-v1.3.10-portable.zip",
-            "size": 92112150,
-            "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.10/haruphoto-v1.3.10-portable.zip",
-            "sha256": "48bd50dc65409c5b9465fae2fdc158a8e07043f661430cdf787e0ee31fb5a1e2"
+            "name": "haruphoto-v1.3.12-portable.zip",
+            "size": 92305852,
+            "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.12/haruphoto-v1.3.12-portable.zip",
+            "sha256": "d025d75d65860283cb85510058b3d2bb3a85bcf2bd44ba9bc4dae4a828ae2ab3"
           },
           {
-            "name": "haruphoto-v1.3.10-Setup.exe",
-            "size": 163839616,
-            "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.10/haruphoto-v1.3.10-Setup.exe",
-            "sha256": "0004740889d806684cbcc11af14b73a5ba68a0e6fc05538e0171575f45452dfa"
+            "name": "haruphoto-v1.3.12-Setup.exe",
+            "size": 164070103,
+            "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.12/haruphoto-v1.3.12-Setup.exe",
+            "sha256": "dc8c16200a2f7f65c2b4d795ab7b50dfde96fcf7d9a7d75fbc9382d9e2430c2f"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 272,
-            "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.10/SHA256SUMS.txt",
-            "sha256": "c8293233cdd6095ff99999e6e87d93c6766cfbf4713ddef848a448c63baa206e"
+            "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.12/SHA256SUMS.txt",
+            "sha256": "6e466875dc396b9dcf92bef554316a581fdd38e80836cad171abf6a3ccee2b43"
           }
         ]
       },
       "nightly": {
-        "tag": "nightly-20261105-46",
-        "name": "haruphoto 1.3.11 Nightly · nightly-20261105-46",
+        "tag": "nightly-20261207-82",
+        "name": "haruphoto 1.3.12 Nightly · nightly-20261207-82",
         "channel": "nightly",
-        "published": "2026-11-05T16:03:17Z",
-        "url": "https://github.com/scj040921/haruphoto/releases/tag/nightly-20261105-46",
-        "body": "Source commit: de47053c5d2fc8f19f690aeb93487487cd09e9f0\n\nNightly 每日测试版：根据当前远端源码构建，可能不稳定。可在设置中切回 Stable。\n\n安装请下载 Setup.exe；便携版请完整解压 portable.zip。无需 CMD 或额外安装 .NET。安装器未商业签名，Windows 可能提示未知发布者。\n\n# 1.3.11 Nightly\r\n\r\n- 引入 Windows Community Toolkit 8.2.251219 的 WinUI 3 分段选择组件，用于设置中的图库显示模式、胶片条显示方式。\r\n- 保留相册玻璃界面与原生键盘焦点行为，减少模式切换的操作步骤。\r\n- 地图地点展开不再等待缩略图解码，照片预览返回防止重复启动动画。\r\n- 全窗口交互动效遵循 Windows 动画效果设置和应用内动画开关。\r\n- 同步此前图库滚动、缩略图驻留、地图缓存、预览与界面布局重构。\r\n- 安装包继续包含 .NET 8、Windows App SDK 与 VC++ 运行库；无需单独安装开发环境。\r\n\r\n这是测试版，请在设置中选择 Nightly 更新通道获取后续测试更新。",
+        "published": "2026-12-07T00:28:10Z",
+        "url": "https://github.com/scj040921/haruphoto/releases/tag/nightly-20261207-82",
+        "body": "Source commit: c2ee6226a23ea0bcca9b3b524f71e8cd97d80a99\n\nNightly 每日测试版：根据当前远端源码构建，可能不稳定。可在设置中切回 Stable。\n\n安装请下载 Setup.exe；便携版请完整解压 portable.zip。无需 CMD 或额外安装 .NET。安装器未商业签名，Windows 可能提示未知发布者。\n\n# v1.3.12 · 快速选片与定位\r\n\r\n- 点击查看器中的照片序号，或按 Ctrl+G，即可输入序号跳转。序号按当前筛选结果或当前地图地点计算，胶片条会跟随选择。\r\n- 查看器工具栏新增收藏按钮。收藏状态与详情栏和 F 快捷键同步。\r\n- 在查看器选择「更多 → 在图库中定位」，可返回当前结果、跳到对应页并短暂描边。瀑布流会提前准备目标附近的卡片。\r\n- 输入序号时暂缓幻灯片播放。输入超出范围时提示有效范围，并保留当前照片。",
         "assets": [
           {
-            "name": "haruphoto-nightly-20261105-46-portable.zip",
-            "size": 92272900,
-            "url": "https://github.com/scj040921/haruphoto/releases/download/nightly-20261105-46/haruphoto-nightly-20261105-46-portable.zip",
-            "sha256": "105f4486030349763e533be1a1eadca1c598533914efc1ee1444348e59d0d504"
+            "name": "haruphoto-nightly-20261207-82-portable.zip",
+            "size": 92305826,
+            "url": "https://github.com/scj040921/haruphoto/releases/download/nightly-20261207-82/haruphoto-nightly-20261207-82-portable.zip",
+            "sha256": "6b0edd5e3e8189e41452a5a71713f0ccf3c6da1f7167a1a968add734cad5955c"
           },
           {
-            "name": "haruphoto-nightly-20261105-46-Setup.exe",
-            "size": 164035250,
-            "url": "https://github.com/scj040921/haruphoto/releases/download/nightly-20261105-46/haruphoto-nightly-20261105-46-Setup.exe",
-            "sha256": "dc261d209c86c66aa8629877c8a5a5bf9af597b777d38907aa26371fd180b281"
+            "name": "haruphoto-nightly-20261207-82-Setup.exe",
+            "size": 164070103,
+            "url": "https://github.com/scj040921/haruphoto/releases/download/nightly-20261207-82/haruphoto-nightly-20261207-82-Setup.exe",
+            "sha256": "38fdc10fc0b9890e66c7a0ded1f5c9ec3132a0d0317dd459688cf2387f614265"
           },
           {
             "name": "SHA256SUMS.txt",
             "size": 296,
-            "url": "https://github.com/scj040921/haruphoto/releases/download/nightly-20261105-46/SHA256SUMS.txt",
-            "sha256": "2c99ceb5d85c9b3efa7af1e8ce0c50173de7cd307ffc3e0c51d378abf5edfe7b"
+            "url": "https://github.com/scj040921/haruphoto/releases/download/nightly-20261207-82/SHA256SUMS.txt",
+            "sha256": "bcf11f11117b5843ed7f104d1f1bee73f04b363f84bac7c47eaf5bf8b3e8ca80"
           }
         ]
       },
       "history": [
+        {
+          "tag": "v1.3.12",
+          "name": "haruphoto 1.3.12 Stable · v1.3.12",
+          "channel": "stable",
+          "published": "2026-12-06T11:49:30Z",
+          "url": "https://github.com/scj040921/haruphoto/releases/tag/v1.3.12",
+          "body": "Source commit: c2ee6226a23ea0bcca9b3b524f71e8cd97d80a99\n\nStable 稳定发行版。\n\n安装请下载 Setup.exe；便携版请完整解压 portable.zip。无需 CMD 或额外安装 .NET。安装器未商业签名，Windows 可能提示未知发布者。\n\n# v1.3.12 · 快速选片与定位\r\n\r\n- 点击查看器中的照片序号，或按 Ctrl+G，即可输入序号跳转。序号按当前筛选结果或当前地图地点计算，胶片条会跟随选择。\r\n- 查看器工具栏新增收藏按钮。收藏状态与详情栏和 F 快捷键同步。\r\n- 在查看器选择「更多 → 在图库中定位」，可返回当前结果、跳到对应页并短暂描边。瀑布流会提前准备目标附近的卡片。\r\n- 输入序号时暂缓幻灯片播放。输入超出范围时提示有效范围，并保留当前照片。",
+          "assets": [
+            {
+              "name": "haruphoto-v1.3.12-portable.zip",
+              "size": 92305852,
+              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.12/haruphoto-v1.3.12-portable.zip",
+              "sha256": "d025d75d65860283cb85510058b3d2bb3a85bcf2bd44ba9bc4dae4a828ae2ab3"
+            },
+            {
+              "name": "haruphoto-v1.3.12-Setup.exe",
+              "size": 164070103,
+              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.12/haruphoto-v1.3.12-Setup.exe",
+              "sha256": "dc8c16200a2f7f65c2b4d795ab7b50dfde96fcf7d9a7d75fbc9382d9e2430c2f"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 272,
+              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.12/SHA256SUMS.txt",
+              "sha256": "6e466875dc396b9dcf92bef554316a581fdd38e80836cad171abf6a3ccee2b43"
+            }
+          ]
+        },
+        {
+          "tag": "v1.3.11",
+          "name": "haruphoto 1.3.11 Stable · v1.3.11",
+          "channel": "stable",
+          "published": "2026-11-18T11:53:23Z",
+          "url": "https://github.com/scj040921/haruphoto/releases/tag/v1.3.11",
+          "body": "Source commit: c3038b0b6c6d949cec4768f54879b99b75bdefd9\n\nStable 稳定发行版。\n\n安装请下载 Setup.exe；便携版请完整解压 portable.zip。无需 CMD 或额外安装 .NET。安装器未商业签名，Windows 可能提示未知发布者。\n\n# v1.3.11 · 影像展厅与照片浏览\r\n\r\n- 新增「影像展厅」。在「设置 → 方案与外观 → 界面风格」中切换，使用顶部导航、圆角玻璃工具栏和按比例排布的照片墙。宽窗口合并标题与工具，窄窗口自动分行。\r\n- 照片查看器在窄窗口整理常用操作，幻灯片和胶片条开关可从「更多」找到，详情面板避开换片按钮。切换照片时保留过渡，正在加载的照片可先显示柔化预览。\r\n- 改进照片操作按钮的键盘可达性，提高文件路径、筛选计数和玻璃菜单图标的可读性。界面动效遵循 Windows 和应用内的动画设置。\r\n- 地图相册新增本地地点浏览，改进缩放、地点照片展开与从预览返回的位置衔接。底图加载失败时可以重试。\r\n- 导入扫描支持取消。照片读取失败时可重试或跳过，后台扫描和元数据修改尽量保持正在浏览的照片与缩放状态。\r\n- 优化图库滚动、缩略图驻留与地图缓存。安装包内含所需运行时，可直接运行安装程序。",
+          "assets": [
+            {
+              "name": "haruphoto-v1.3.11-portable.zip",
+              "size": 92296396,
+              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.11/haruphoto-v1.3.11-portable.zip",
+              "sha256": "bf4feeb00734578707f2d50ae5b41cdd45e4f4060604b6b164b47d75d1b82df9"
+            },
+            {
+              "name": "haruphoto-v1.3.11-Setup.exe",
+              "size": 164058802,
+              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.11/haruphoto-v1.3.11-Setup.exe",
+              "sha256": "832b8ede45c260c8123aeea80213bdf4ef566409b37589f01b4ce66635ea203e"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 272,
+              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.11/SHA256SUMS.txt",
+              "sha256": "b1aeee5034e3d570617649602b81dfe1f12004574cbad4bce829c1352a349d33"
+            }
+          ]
+        },
         {
           "tag": "v1.3.10",
           "name": "haruphoto 1.3.10 Stable · v1.3.10",
@@ -383,85 +439,126 @@
               "sha256": "72a81beef4a63d0c9af9f48f493309cfdbd8666a2a3dfbc0af2bf2f57d5910ac"
             }
           ]
-        },
-        {
-          "tag": "v1.3.4",
-          "name": "haruphoto 1.3.4 Stable · v1.3.4",
-          "channel": "stable",
-          "published": "2026-10-13T15:00:01Z",
-          "url": "https://github.com/scj040921/haruphoto/releases/tag/v1.3.4",
-          "body": "Source commit: 630bc86c6175663f23170795013a14167fad9e0f\n\nStable 稳定发行版。\n\n安装请下载 Setup.exe；便携版请完整解压 portable.zip。无需 CMD 或额外安装 .NET。安装器未商业签名，Windows 可能提示未知发布者。\n\n# v1.3.4：更新流程、深色对比度与按钮样式\r\n\r\n- 将手动检查更新入口收敛到“设置 → 关于与更新”，避免重复入口和设置弹窗冲突造成的崩溃。\r\n- 检查更新请求随设置窗口生命周期取消；关闭窗口后不再访问已销毁的界面。\r\n- 更新完成后等待新进程报告启动就绪，再提交版本切换；启动失败时恢复旧文件并重新打开旧版本。\r\n- 修正 Windows PowerShell 更新器的模块搜索路径和工作目录，避免升级重启后清理工作目录时失败。\r\n- 调整深色模式下设置页标题文字的前景色，增强层级标题的可读性。\r\n- 统一操作按钮圆角为 12px；照片卡片、详情操作和设置按钮沿用同一规则，边框卡片保持原有造型。\r\n\r\n本地验证包括 57 项逻辑回归、6 项 Windows PowerShell 更新器场景、按钮样式源文件检查，以及桌面构建的版本与启动路径核对。自动检查不等同于人工逐项点击验收。",
-          "assets": [
-            {
-              "name": "haruphoto-v1.3.4-portable.zip",
-              "size": 90389041,
-              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.4/haruphoto-v1.3.4-portable.zip",
-              "sha256": "780cda1811f8a01d108a2a6b5e4518556189f3d6d3f5e79590b85d385e78ced5"
-            },
-            {
-              "name": "haruphoto-v1.3.4-Setup.exe",
-              "size": 162173566,
-              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.4/haruphoto-v1.3.4-Setup.exe",
-              "sha256": "fd254c64e94b1c640748942b7d1e48f4cff4a38e6d91a06b30fe1dd76f04c12e"
-            },
-            {
-              "name": "SHA256SUMS.txt",
-              "size": 270,
-              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.4/SHA256SUMS.txt",
-              "sha256": "3a6cc069857f7ef9a1bc42eabf58a227c2ed59d347f84bad1d7a9edd93a18a53"
-            }
-          ]
-        },
-        {
-          "tag": "v1.3.3",
-          "name": "haruphoto 1.3.3 Stable · v1.3.3",
-          "channel": "stable",
-          "published": "2026-10-13T13:59:14Z",
-          "url": "https://github.com/scj040921/haruphoto/releases/tag/v1.3.3",
-          "body": "Source commit: 22525a8b01fe3f768761ff5ec65767a21c9916cf\n\nStable 稳定发行版。\n\n安装请下载 Setup.exe；便携版请完整解压 portable.zip。无需 CMD 或额外安装 .NET。安装器未商业签名，Windows 可能提示未知发布者。\n\n# v1.3.3：Stable / Nightly 更新通道\r\n\r\n- 更新发现统一读取本仓库 GitHub Releases。Stable 只读取正式稳定版；Nightly 读取独立每日预发行版本。\r\n- 设置 → 关于与更新，新增通道选择与公益代理开关。Nightly 有不稳定风险，可主动切回 Stable；切换可能回退版本，不自动安装。\r\n- 内置 `https://gh-proxy.org/` 为直连失败后的公开包备用下载通道，不接收照片、图库、登录令牌或 API 请求。关闭开关后仅直连。\r\n- SHA256 以 GitHub 直接返回的校验信息为准；错误大小、损坏包、篡改包、错误发行通道/标签都拒绝安装。失败保留旧版本。\r\n- 源码推送到 master 后，Action 自动编译并保存七天测试产物；每天北京时间 02:23 从最新 master 检查变化，有变化才发布 Nightly。Stable 仍需推送 `vX.Y.Z` 标签。\r\n- Nightly 标签不可变，每个安装包附带通道、源码 commit、标签及版本信息。不会覆盖 Stable 的 latest 入口，也不重复安装同一个 Nightly。\r\n\r\n公共代理不保证持续可用；GitHub API 限流时直接读取同仓库 Release 页面和 Release 资产作为备用；GitHub 全部直连路径不通则明确失败，不使用第三方提供的元数据冒充 GitHub。GitHub 定时任务可能延迟或因仓库长期无活动暂停。\r\n既有安装器“此应用无法运行”的反馈尚缺实际报错文件路径与哈希，本次通道改造不代表该安装问题已定位。安装器仍未商业签名。\r\n新增设置本轮已通过编译及逻辑测试，尚未进行完整人工点击验收。",
-          "assets": [
-            {
-              "name": "haruphoto-v1.3.3-portable.zip",
-              "size": 90386874,
-              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.3/haruphoto-v1.3.3-portable.zip",
-              "sha256": "03856202fb7b0d170e4f8262ab750a75b36776175be35166ec898258569f8b76"
-            },
-            {
-              "name": "haruphoto-v1.3.3-Setup.exe",
-              "size": 162171518,
-              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.3/haruphoto-v1.3.3-Setup.exe",
-              "sha256": "0ce964f4979edefd32ff53c585f7809551ac3706766e6ed7c9b196348444b539"
-            },
-            {
-              "name": "SHA256SUMS.txt",
-              "size": 270,
-              "url": "https://github.com/scj040921/haruphoto/releases/download/v1.3.3/SHA256SUMS.txt",
-              "sha256": "cc2e88eaebc92b87104c951b937a04d7d297e50511a1f2b32fa9323b7e59533c"
-            }
-          ]
         }
       ]
     },
     "harumusic": {
-      "supplemental": [],
+      "supplemental": [
+        {
+          "tag": "harumusic-android-stable-0.1.16",
+          "name": "HaruMusic 0.1.16 (stable)",
+          "channel": "stable",
+          "published": "2026-12-06T11:21:00Z",
+          "url": "https://github.com/scj040921/haruapps/releases/tag/harumusic-android-stable-0.1.16",
+          "body": "# HaruMusic 0.1.16\n\n- 切歌时继续显示上一首的封面和歌词，等新曲可播放后一起切换。播放栏会显示查找音源或缓冲进度，可随时取消等待。\n- 优先接管下一首已开始的预加载，避免重复发起音频请求。将缓冲曲目移出队列会取消加载；重排后可以沿新的队列继续切歌。\n- 暂停后定位进度会保存当前位置，应用进入后台时也会保存。不同音源里同 ID 的歌曲不再共用新保存的播放进度。\n- Windows 歌词浮窗跟随真实音频时间，缓冲时不会继续高亮，跳回 0 秒可正确归零。\n- 修复 Windows 本地文件路径被音频引擎拒绝的问题，旧队列和历史记录中的本地路径可继续使用。\n- Windows 通过公开的 GitHub 正式版清单检查更新，无需 GitHub CLI 或 GitHub 登录。Android 仍读取单独签名的正式版更新清单。",
+          "assets": [
+            {
+              "name": "HaruMusic-0.1.16-android-release.apk",
+              "size": 113581228,
+              "url": "https://github.com/scj040921/haruapps/releases/download/harumusic-android-stable-0.1.16/HaruMusic-0.1.16-android-release.apk",
+              "sha256": "40052929a44d68d389e5af842ed192ee00a4261009ed90c9861436ab46232c93"
+            }
+          ]
+        },
+        {
+          "tag": "harumusic-android-nightly-0.1.16-nightly.30",
+          "name": "HaruMusic 0.1.16-nightly.30 (nightly)",
+          "channel": "nightly",
+          "published": "2026-12-06T11:17:15Z",
+          "url": "https://github.com/scj040921/haruapps/releases/tag/harumusic-android-nightly-0.1.16-nightly.30",
+          "body": "HaruMusic nightly build 0.1.16-nightly.30",
+          "assets": [
+            {
+              "name": "HaruMusic-0.1.16-nightly.30-android-release.apk",
+              "size": 113581240,
+              "url": "https://github.com/scj040921/haruapps/releases/download/harumusic-android-nightly-0.1.16-nightly.30/HaruMusic-0.1.16-nightly.30-android-release.apk",
+              "sha256": "acd966738ceebad6640b1c494990b1a33ddae223d5d945ac6f885951634c9e8a"
+            }
+          ]
+        }
+      ],
       "stable": {
-        "tag": "v0.1.12",
-        "name": "HaruMusic 0.1.12",
+        "tag": "v0.1.16",
+        "name": "HaruMusic 0.1.16",
         "channel": "stable",
-        "published": "2026-11-12T15:55:40Z",
-        "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.12",
-        "body": "# HaruMusic 0.1.12\n\n- 移除安卓顶栏和底栏周围的整条背景遮罩。页面滚动区域延伸至屏幕边缘，顶部安全间距随正文滚动；顶栏在滚动后收起，返回顶部时恢复。\n- 提高导航、迷你播放器、按钮和播放设置的玻璃通透度，减轻白色叠层、高光和阴影，关闭安卓系统栏对比遮罩。\n- 底栏玻璃滑块支持左右触摸拖动、随速度拉伸和弹簧回弹，中途可反向打断。处理手势取消、尺寸变化和减少动态效果设置，并修复链接拖拽与安卓触摸捕获冲突。\n- 彻底移除 Salt UI 的入口、设置、播放器分支和样式，旧选择自动迁移到 Liquid Glass，保留歌词偏好、曲库和音源配置。\n\n验证：156 项单元测试、类型检查、国际化检查、生产构建和嵌入 API 流媒体测试通过；自动化验证了安卓布局、鼠标及触摸手势、歌词和下载交互，并启动实际 Electron 渲染器检查了旧配置迁移与 Liquid Glass 播放界面。手机原生系统栏和不同 WebView 的实际合成效果仍以设备验收为准。",
+        "published": "2026-12-06T11:15:53Z",
+        "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.16",
+        "body": "# HaruMusic 0.1.16\n\n- 切歌时继续显示上一首的封面和歌词，等新曲可播放后一起切换。播放栏会显示查找音源或缓冲进度，可随时取消等待。\n- 优先接管下一首已开始的预加载，避免重复发起音频请求。将缓冲曲目移出队列会取消加载；重排后可以沿新的队列继续切歌。\n- 暂停后定位进度会保存当前位置，应用进入后台时也会保存。不同音源里同 ID 的歌曲不再共用新保存的播放进度。\n- Windows 歌词浮窗跟随真实音频时间，缓冲时不会继续高亮，跳回 0 秒可正确归零。\n- 修复 Windows 本地文件路径被音频引擎拒绝的问题，旧队列和历史记录中的本地路径可继续使用。\n- Windows 通过公开的 GitHub 正式版清单检查更新，无需 GitHub CLI 或 GitHub 登录。Android 仍读取单独签名的正式版更新清单。",
         "assets": [
           {
-            "name": "HaruMusic-0.1.12-win-x64.exe",
-            "size": 125036168,
-            "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.12/HaruMusic-0.1.12-win-x64.exe",
-            "sha256": "75f08151122a78be63ef808e08ebe3fcbbc649ac46efc0cb60796e95dfbaeada"
+            "name": "HaruMusic-0.1.16-win-x64.exe",
+            "size": 126292549,
+            "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.16/HaruMusic-0.1.16-win-x64.exe",
+            "sha256": "2f227f29d5754c05af224dad1856a2ecc1da30a47f209fb58935f64f1d332234"
           }
         ]
       },
       "nightly": null,
       "history": [
+        {
+          "tag": "v0.1.16",
+          "name": "HaruMusic 0.1.16",
+          "channel": "stable",
+          "published": "2026-12-06T11:15:53Z",
+          "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.16",
+          "body": "# HaruMusic 0.1.16\n\n- 切歌时继续显示上一首的封面和歌词，等新曲可播放后一起切换。播放栏会显示查找音源或缓冲进度，可随时取消等待。\n- 优先接管下一首已开始的预加载，避免重复发起音频请求。将缓冲曲目移出队列会取消加载；重排后可以沿新的队列继续切歌。\n- 暂停后定位进度会保存当前位置，应用进入后台时也会保存。不同音源里同 ID 的歌曲不再共用新保存的播放进度。\n- Windows 歌词浮窗跟随真实音频时间，缓冲时不会继续高亮，跳回 0 秒可正确归零。\n- 修复 Windows 本地文件路径被音频引擎拒绝的问题，旧队列和历史记录中的本地路径可继续使用。\n- Windows 通过公开的 GitHub 正式版清单检查更新，无需 GitHub CLI 或 GitHub 登录。Android 仍读取单独签名的正式版更新清单。",
+          "assets": [
+            {
+              "name": "HaruMusic-0.1.16-win-x64.exe",
+              "size": 126292549,
+              "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.16/HaruMusic-0.1.16-win-x64.exe",
+              "sha256": "2f227f29d5754c05af224dad1856a2ecc1da30a47f209fb58935f64f1d332234"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.15",
+          "name": "HaruMusic 0.1.15",
+          "channel": "stable",
+          "published": "2026-11-18T11:17:58Z",
+          "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.15",
+          "body": "# HaruMusic 0.1.15\n\n- Android 和 Windows 的歌曲菜单可将歌曲加到队列末尾，不打断当前播放。专辑选曲、艺人和历史推荐批量追加时保留已有顺序，按音源与歌曲 ID 去重。\n- 播放队列新增「待播」筛选，可与歌曲或艺人搜索同时使用。点「定位当前」可回到完整队列。\n- 手动切歌失败时保留仍可播放的当前曲，恢复队列位置；上一首结束或报错不会抢占正在解析的新曲。\n- Android 顶栏向下滚动收起、向上滚动唤回；纯歌词标题不再遮挡歌词，退出移至左上角。\n- 基础设置新增「降低透明度」，可即时调整导航与播放控件；Windows 收起侧边栏后保留可读的导航名称。",
+          "assets": [
+            {
+              "name": "HaruMusic-0.1.15-win-x64.exe",
+              "size": 126286637,
+              "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.15/HaruMusic-0.1.15-win-x64.exe",
+              "sha256": "df557ea5eeba37f68633e304b29318f3eb77bd4c026c10ff3827acb2ac07912b"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.14",
+          "name": "HaruMusic 0.1.14",
+          "channel": "stable",
+          "published": "2026-11-16T12:53:08Z",
+          "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.14",
+          "body": "# HaruMusic 0.1.14\n\n- 播放队列新增歌曲/艺人搜索、定位当前、仅保留当前、下一首播放及单曲操作菜单。搜索支持大小写、全角字符和多个关键词。\n- 队列支持手机触摸与鼠标拖动排序，拖至列表边缘可自动滚动；方向键也可调整顺序。取消操作、窗口变化和失焦会停止拖动，保留虚拟列表以适配长队列。\n- 重做队列排版与弹窗交互：两行媒体信息、圆角悬浮面板、当前项珊瑚红标记和即时操作反馈；确认弹窗位于队列之上，安卓返回优先关闭确认框。\n- 安卓下载页新增搜索、失败任务筛选、重试忙碌状态、失败任务清理确认，以及已下载音乐连续播放。音频文件在每首开始时才从本机读取，新任务事件和并发刷新不会遗漏列表更新。\n- 修复不同音源使用相同歌曲 ID 时，队列定位、下一首、删除、随机顺序恢复可能混淆的问题；播放完成准备后按最新队列重新同步索引。\n- 修复迷你窗口删除当前歌曲时重复切歌的竞争；缩小安卓返回按钮侧的预留宽度，改善窄屏二级页面标题截断。\n\n验证：179 项单元测试、类型检查、生产构建、嵌入 API 测试，以及移动端和实际 Electron 窗口的自动化回归检查。离线流程通过原生桥接模拟读取两首本地 WAV，由真实音频元素播放并切换；此检查不等同于实体 Android 手机或所有音频格式验收。",
+          "assets": [
+            {
+              "name": "HaruMusic-0.1.14-win-x64.exe",
+              "size": 126282782,
+              "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.14/HaruMusic-0.1.14-win-x64.exe",
+              "sha256": "6dd8fe160eb7eefa7167ddf9bb1628f0c01246ae1a9e8c9cc19dc54950f2fd13"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.13",
+          "name": "HaruMusic 0.1.13",
+          "channel": "stable",
+          "published": "2026-11-16T11:37:08Z",
+          "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.13",
+          "body": "# HaruMusic 0.1.13\n\n- 修复桌面端本地 API 启动时的端口占用竞争：确认真实监听成功后再加载主窗口，冲突时自动选择后续端口，避免未处理异常和首页抢先连接。\n- 修复音频时间停止前进时，重复缓冲事件会无限延后卡流恢复的问题。恢复判断依据实际音频时间的变化；后台仅事件被节流但音频仍前进时，不会误切歌。\n- 手动更换音源期间保留旧音频，准备完成后按当前实际进度衔接；暂停状态保持不变，解析失败时不再留下静音。\n- 安卓和桌面统一使用播放器 store 控制恢复的歌曲，避免首次打开歌词页时因歌词模块尚未初始化导致播放按钮无响应。\n- 歌词连续切行时保留滚动弹簧速度，拖动、关闭播放页和减少动态效果设置仍可即时打断。\n- 播放设置改为四周留空的大圆角玻璃面板，统一珊瑚红选中态；补齐对话框语义、焦点循环、Esc 关闭和焦点恢复。安卓返回键优先关闭设置或队列，再收起播放页。\n- 底栏手势开始时缓存按钮位置，避免拖动时逐帧读取布局；320px 窄屏仍保留至少 44px 的导航触摸目标。\n\n验证：167 项单元测试、TypeScript、国际化检查、生产构建和安卓嵌入 API 流媒体测试通过。自动化检查覆盖移动布局、真实触摸事件、手势中断、弹窗焦点及关闭顺序、歌词拖动和诊断界面。实体手机的音源可用性、网络时延与原生返回键仍需设备验收，不能据此保证所有在线歌曲均可播放。",
+          "assets": [
+            {
+              "name": "HaruMusic-0.1.13-win-x64.exe",
+              "size": 126281553,
+              "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.13/HaruMusic-0.1.13-win-x64.exe",
+              "sha256": "609a8c3c12fb4d558fe586299a2a8be1c6789efaddbc1122980871f966483692"
+            }
+          ]
+        },
         {
           "tag": "v0.1.12",
           "name": "HaruMusic 0.1.12",
@@ -477,72 +574,36 @@
               "sha256": "75f08151122a78be63ef808e08ebe3fcbbc649ac46efc0cb60796e95dfbaeada"
             }
           ]
-        },
-        {
-          "tag": "v0.1.11",
-          "name": "HaruMusic 0.1.11",
-          "channel": "stable",
-          "published": "2026-11-12T09:35:00Z",
-          "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.11",
-          "body": "# HaruMusic 0.1.11\n\n- Give online track preparation a shared 15-second budget across resolution, initial media buffering and refresh retries, rather than restarting full independent budgets. Internal network retries share the original audio deadline. Failed media URLs are skipped briefly so fallback does not keep selecting the same bad link.\n- Abort pending audio loads and stop scheduling old source work when another song is selected. Bound sandbox HTTP calls and native plugin media calls to their stage budgets. Warm only the immediate next track, and discard outdated warmup results before publishing them.\n- Add a Playback Diagnostics section in mobile playback settings. Copy the last five attempts' resolution, buffering and total timing and source outcomes; reports omit audio URLs, HTTP headers and internal request IDs.\n- Reserve the mobile toolbar area once at layout level and give page content its own scroll viewport below it. Remove duplicate top safe-area padding from search/download pages. Artwork, titles and rows no longer scroll under the top controls.\n- Center and enlarge Android player track titles with weight 800, a tight system sans-serif stack and symmetric side gutters; center artist metadata and position Like independently.\n\nValidation: 153 unit tests; TypeScript; embedded API streaming/cancellation smoke checks; mobile browser checks for five routes with simulated status-bar insets, title centering/weight/size, lyric gestures and diagnostics UI. Public-source latency on the user's physical phone remains unmeasured. A bounded budget prevents compounded waits but cannot make an inaccessible source playable.",
-          "assets": [
-            {
-              "name": "HaruMusic-0.1.11-win-x64.exe",
-              "size": 125042949,
-              "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.11/HaruMusic-0.1.11-win-x64.exe",
-              "sha256": "52427e24f8ca53726dd21150f94e292534ff8460c2b4f6558c45c52daa11d007"
-            }
-          ]
-        },
-        {
-          "tag": "v0.1.10",
-          "name": "HaruMusic 0.1.10",
-          "channel": "stable",
-          "published": "2026-11-12T09:04:54Z",
-          "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.10",
-          "body": "# HaruMusic 0.1.10\n\n- Remove the local dark gradient under Android player controls so the album atmosphere continues to the bottom edge.\n- Give the preferred music source a 350ms head start, then allow at most two enabled sources to resolve concurrently. Use the first verified result at that source's highest supported quality; stop scheduling additional sources once a result wins. URL-cache writes no longer delay playback startup.\n- Add native Android DownloadManager integration, a download list, progress, cancellation, re-resolution retry and confirmed deletion. Downloads continue in the system background. Completed tracks can be played offline inside HaruMusic, including after reopening the app. Android 10+ uses Music/HaruMusic; older Android versions use app-specific Music storage.\n- Add a brief, skippable intro using the shared desktop logo; honor reduced-motion preferences and allow Back to dismiss it.\n- Improve mobile playback button semantics, keyboard access, touch targets and accessibility appearance fallbacks. See docs/HIG-AUDIT-0.1.10.md for inspected areas and remaining device-level acceptance checks.\n\nValidation: 148 unit tests, TypeScript, Android Java compilation, embedded streaming/cancellation smoke checks, and mobile browser UI checks with a native bridge fixture. Automated approval blocked the emulator APK installation/download integration command; actual native download completion and real-network playback latency remain unverified on a physical phone. This release does not claim full HIG compliance or universal source availability.",
-          "assets": [
-            {
-              "name": "HaruMusic-0.1.10-win-x64.exe",
-              "size": 125037498,
-              "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.10/HaruMusic-0.1.10-win-x64.exe",
-              "sha256": "74cbf8fba6c87b69247b754f802de34541578540d82117d3b870c284d41e76ae"
-            }
-          ]
-        },
-        {
-          "tag": "v0.1.9",
-          "name": "HaruMusic 0.1.9",
-          "channel": "stable",
-          "published": "2026-11-12T07:52:59Z",
-          "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.9",
-          "body": "# HaruMusic 0.1.9\n\n- Stream media continuously through the on-device gateway on Android and desktop instead of buffering a full range block before responding. Preserve source headers, byte ranges, cancellation and backpressure. No external public proxy is required by this transport.\n- Start playback at the first decoded audio frame. Desktop media probes stop after audio headers instead of reading a complete file from CDNs that ignore Range.\n- Fix normal mobile lyrics accidentally being flex-centered outside their scrolling viewport. Restore current-line focus, translation and complete wrapping. Use stable line metrics, interruptible spring scrolling and audio-clock paint updates for both lyric modes.\n- Close auxiliary windows and active HTTP work during Windows update installation. The installer closes only the executable at its destination installation path, including its helper process tree.\n\nValidation: 141 unit tests, TypeScript, embedded API streaming/cancellation checks and mobile viewport automation. Real-device public source playback and end-to-end replacement of an already installed desktop app remain separate acceptance checks; source catalog and account restrictions still apply.",
-          "assets": [
-            {
-              "name": "HaruMusic-0.1.9-win-x64.exe",
-              "size": 125035911,
-              "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.9/HaruMusic-0.1.9-win-x64.exe",
-              "sha256": "dc0c568ed8dd4923317db798322ceeba05d1a3eef18978052679e73d8dbc7921"
-            }
-          ]
-        },
-        {
-          "tag": "v0.1.8",
-          "name": "HaruMusic 0.1.8",
-          "channel": "stable",
-          "published": "2026-11-11T18:53:28Z",
-          "url": "https://github.com/scj040921/HaruMusic/releases/tag/v0.1.8",
-          "body": "# HaruMusic 0.1.8\n\n- Reduce Android first-audio buffering by requesting 128 KiB foreground media blocks; keep bounded read-ahead and cancellation, with the desktop cache retaining its 512 KiB default.\n- Cap music source resolution at 6 seconds per provider and 12 seconds for the full chain. Stop repeating Netease quality requests after an account or risk-control rejection, preserve a valid highest-quality fallback, and show a short source failure reason.\n- Match cross-platform MusicFree results against the native catalog item before resolving, preserving its native ID, hash, and available qualities; cache verified matches briefly to speed repeat playback.\n- Keep album artwork prominent in the immersive Android player, raise the control cluster, and update the blurred artwork atmosphere from the audio clock at a low update rate to reduce unnecessary rendering work.\n\nValidation: 139 automated tests, TypeScript checks, and Android embedded API smoke checks including the 128 KiB first-range assertion. The emulator has no outbound network, so live provider playback could not be verified there. Source access still depends on each provider's current catalog, account permissions, and CDN availability; no parser can guarantee every online track.\n\nThe bounded range scheduling approach was studied from [Salt Extend Online](https://github.com/YGHFv/Salt-Extend-Online). HaruMusic implements it independently for Fetch and HTML audio; it does not bundle the project's Java or BASS implementation.",
-          "assets": [
-            {
-              "name": "HaruMusic-0.1.8-win-x64.exe",
-              "size": 125033538,
-              "url": "https://github.com/scj040921/HaruMusic/releases/download/v0.1.8/HaruMusic-0.1.8-win-x64.exe",
-              "sha256": "7822a20505951f38356599db7a8e211525fd5b1e5cb990f6da7acfc9cca4fc16"
-            }
-          ]
         }
       ]
+    },
+    "harutv": {
+      "supplemental": [],
+      "stable": null,
+      "nightly": null,
+      "history": [],
+      "preview": {
+        "tag": "v0.4.1",
+        "name": "haruTV 0.4.1 Preview · LIBVIO 桌面点播",
+        "channel": "preview",
+        "published": "2026-11-13T07:45:30Z",
+        "url": "https://github.com/scj040921/haruTV/releases/tag/v0.4.1",
+        "body": "haruTV 0.4.1 Preview 新增 LIBVIO 桌面网页点播源。\r\n\r\n- 在全局搜索中搜索片名，或粘贴 LIBVIO `/w/编号-线路-集数.html` 播放页链接。\r\n- 从实际网页读取播放线路和剧集列表，在应用内嵌的沙盒网站播放器中播放，并保存观看进度。\r\n- 桌面版新增 `LIBVIO · 网页点播` 预置源，保留已有源、选择和观看记录。\r\n- 在页面刷新和渲染进程退出时释放网页播放器，避免离开页面后仍在播放。\r\n- 普通 MP4 使用原生视频播放分流，避免误走 HLS 分片预取。\r\n- 保留 0.4.0 的 8 组首页推荐、组合分类筛选、真实品牌 Logo 和 4,607 条厂牌目录记录。\r\n\r\nLIBVIO 是桌面网页适配，不是 CMS API。网站会话仅保存在本机，不导出；源码和安装包不包含个人账号或登录凭证。首次使用可能需要正常的网站验证。网页源暂不支持应用内下载和本机跳过标记。网站结构和线路可用性可能变化。\r\n\r\n验证：626 项测试、TypeScript 检查、ESLint 检查及 Windows 安装包构建通过。在正式安装的桌面应用中，所提供样本已解码出 1920×1080 视频画面，搜索链接、关键词搜索、线路切换、全屏与退出、续播、观看进度写入及导航关闭播放器已验证；当前网络有缓冲，不据此宣称 4K、HDR 或高码率。厂牌目录记录也不等于可播放视频数量。\r\n\r\nWindows x64 开发预览，安装包未签名。可直接覆盖安装，当前没有应用自动更新通道。SHA256SUMS.txt 对应本页附件文件名。\r\n\r\n项目采用 AGPL-3.0-or-later；代码归属与第三方许可见仓库 NOTICE.md、LICENSE、DATA-LICENSE.md。",
+        "assets": [
+          {
+            "name": "haruTV.Setup.0.4.1.exe",
+            "size": 204170932,
+            "url": "https://github.com/scj040921/haruTV/releases/download/v0.4.1/haruTV.Setup.0.4.1.exe",
+            "sha256": "d43fa2b715b7c4b1602892f03a5b9b53cfcb992837a4f772d68b2343f362c4a8"
+          },
+          {
+            "name": "SHA256SUMS.txt",
+            "size": 189,
+            "url": "https://github.com/scj040921/haruTV/releases/download/v0.4.1/SHA256SUMS.txt",
+            "sha256": "29fffd5e95fff63971de1f359f3777c9516e1c2bb0ee4c12f95e26599cbefc28"
+          }
+        ]
+      }
     }
   }
 }

@@ -31,12 +31,14 @@ assert.equal(
   "Duplicate homepage showcase",
 );
 let checkedLinks = 0;
-const iconBytes =
-  (await stat(path.join(root, "assets/resume-studio.png"))).size +
-  (await stat(path.join(root, "assets/haruphoto.png"))).size;
+const iconBytes = (
+  await Promise.all(
+    products.map((p) => stat(path.join(root, "assets", p.icon))),
+  )
+).reduce((total, icon) => total + icon.size, 0);
 assert(
-  iconBytes < 120000,
-  `App icons exceed 120 KB performance budget: ${iconBytes}`,
+  iconBytes < 150000,
+  `App icons exceed 150 KB performance budget: ${iconBytes}`,
 );
 assert(
   (await stat(path.join(root, "assets/app.js"))).size < 30000,
@@ -102,21 +104,29 @@ for (const file of files.filter((f) => f.endsWith(".html"))) {
   }
 }
 for (const p of products) {
-  assert(snapshot.products[p.id].stable, `Stable missing: ${p.id}`);
+  assert(
+    snapshot.products[p.id].stable || snapshot.products[p.id].preview,
+    `Release missing: ${p.id}`,
+  );
   for (const release of [
     snapshot.products[p.id].stable,
     snapshot.products[p.id].nightly,
+    snapshot.products[p.id].preview,
     ...(snapshot.products[p.id].supplemental || []),
   ]) {
-    const channel = release?.channel;
     if (!release) continue;
-    assert.equal(release.channel, channel);
+    assert(["stable", "nightly", "preview"].includes(release.channel));
+    const allowedRepos = [p.repo, p.androidRepo].filter(Boolean);
     assert(
-      release.url.startsWith(`https://github.com/${p.repo}/releases/tag/`),
+      allowedRepos.some((repo) =>
+        release.url.startsWith(`https://github.com/${repo}/releases/tag/`),
+      ),
     );
     for (const asset of release.assets) {
       assert(
-        asset.url.startsWith(`https://github.com/${p.repo}/releases/download/`),
+        allowedRepos.some((repo) =>
+          asset.url.startsWith(`https://github.com/${repo}/releases/download/`),
+        ),
       );
       assert(asset.size > 0);
       if (asset.sha256) assert.match(asset.sha256, /^[a-f0-9]{64}$/i);
@@ -160,7 +170,7 @@ const split = selectReleases(
 assert.equal(split.nightly.tag, "desktop-new");
 assert.equal(split.supplemental[0].tag, "android-new");
 
-assert.equal(guides.length, 11);
+assert.equal(guides.length, 12);
 console.log(
-  `PASS: ${files.filter((f) => f.endsWith(".html")).length} HTML pages; ${checkedLinks} local links/anchors; 11 guides; release provenance, checksums, and Stable/Nightly sorting.`,
+  `PASS: ${files.filter((f) => f.endsWith(".html")).length} HTML pages; ${checkedLinks} local links/anchors; ${guides.length} guides; release provenance, checksums, and Stable/Nightly sorting.`,
 );
